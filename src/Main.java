@@ -26,7 +26,7 @@ public class Main {
         else{
             System.out.println("You are NOT enrolled");
         }
-        
+
 
         scanner.close();
     }
